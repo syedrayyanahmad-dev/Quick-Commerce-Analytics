@@ -1,6 +1,6 @@
 
 CREATE TABLE Orders (
-    Order_ID VARCHAR(20),
+    Order_ID VARCHAR(20) PRIMARY KEY,
     Platform VARCHAR(20),
     City VARCHAR(50),
     Customer_ID VARCHAR(20),
